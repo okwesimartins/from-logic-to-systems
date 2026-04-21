@@ -1,0 +1,25 @@
+name: Use case suggestion
+description: Propose a practical use case or example to add
+labels: [example]
+body:
+  - type: input
+    id: area
+    attributes:
+      label: Area of the playbook
+      placeholder: Diagnosis, Translation, Architecture, Risk, Compliance
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Scenario
+      description: Describe the use case you want added.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this helps
+      description: Explain how the example would improve understanding.
+    validations:
+      required: true

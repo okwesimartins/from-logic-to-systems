@@ -1,0 +1,26 @@
+name: Content improvement
+description: Suggest an improvement to the playbook content
+labels: [content]
+body:
+  - type: input
+    id: section
+    attributes:
+      label: Section or file
+      description: Which section or file does this affect?
+      placeholder: docs/part-1-diagnosis/01-...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What needs improvement?
+      description: Describe the issue clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: recommendation
+    attributes:
+      label: Suggested improvement
+      description: What change would make this more useful?
+    validations:
+      required: true
